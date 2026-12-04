@@ -45,12 +45,6 @@
   <img src="https://skillicons.dev/icons?i=mysql,git,github,vscode" />
 </p>
 
----
-
-## 🧠 Competitive Programming
-
-I regularly practice problem solving on competitive programming platforms.
-
 ### 🏆 My Profiles
 
 <p>
@@ -67,24 +61,6 @@ I regularly practice problem solving on competitive programming platforms.
   </a>
 </p>
 
-### 📚 Topics I'm Practicing
-
-```text
-Data Structures
-Algorithms
-Problem Solving
-Dynamic Programming
-Graph Algorithms
-Greedy Algorithms
-Divide & Conquer
-Sorting & Searching
-```
-### 💻 Competitive Programming
-
-A collection of my solutions and problem-solving practice from:
-
-**Codeforces • CodeChef • AtCoder**
-
 ## 📊 GitHub Statistics
 
 <p align="center">
@@ -95,18 +71,6 @@ A collection of my solutions and problem-solving practice from:
 <p align="center">
   <img src="https://streak-stats.demolab.com?user=rakibulhasan105&theme=tokyonight&hide_border=true" />
 </p>
-
----
-
-## 📈 My Coding Journey
-
-```text
-Learn → Practice → Solve → Build → Improve → Repeat 🔄
-```
-
-I believe consistency is more important than perfection.
-
----
 
 ## 🤝 Connect With Me
 
